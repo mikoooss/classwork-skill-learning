@@ -9,8 +9,14 @@
     <div class="container">
         <div class="navbar">
             <h1 class="skills-tracker">Skills Tracker</h1>
-            <p class="email">meirzhanbektemir@gmail.com</p>
-            <h2 class="log-out">Log Out</h2>
+            <nav class="hidden">
+                <p class="email active">meirzhanbektemir@gmail.com</p>
+                <h2 class="log-out active">Log Out</h2>
+            </nav>
+            <div class="btns">
+                <button class="btn-burger active">&#9776;</button>
+                <button class="btn-close hidden">&#10006;</button>
+            </div>
         </div>
         <hr>
         <div class="other">
@@ -104,6 +110,27 @@
             </div>
         </div>
     </div>
+    <style>
+        .active {
+            display: flex;
+        }
+        .hidden {
+            display: none;
+        }
+        .btns {
+            display: none;
+        }
+        @media screen and (max-width: 600px) {
+            .btns {
+                display: flex;
+            }
+            nav {
+                display: flex;
+                flex-direction: column;
+                align-items: start;
+            }
+        }
+    </style>
     <script src="script.js"></script>
 </body>
 </html>

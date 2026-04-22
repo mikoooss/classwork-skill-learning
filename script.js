@@ -62,6 +62,9 @@ intermediate = document.querySelector('.intermediate');
 beginner = document.querySelector('.beginner');
 beginnerText = document.querySelector('.beginner-text');
 recentSessionsText = document.querySelector('.recent-sessions-text');
+const btnBurger = document.querySelector('.btn-burger')
+const btnClose = document.querySelector('.btn-close')
+const nav = document.querySelector('nav')
 viewAll.style.textDecoration = 'underline';
 line.style.opacity = '0.2';
 navBar.style.display = 'flex';
@@ -242,3 +245,14 @@ buildDashboardLayout.style.fontSize = '20px';
 buildDashboardLayout.style.fontWeight = 'bold';
 studiedHierarchy.style.fontSize = '20px';
 studiedHierarchy.style.fontWeight = 'bold';
+
+btnBurger.addEventListener('click', function () {
+    btnClose.classList.toggle('hidden')
+    btnBurger.classList.toggle('hidden')
+    nav.classList.toggle('hidden')
+})
+btnClose.addEventListener('click', function () {
+    btnClose.classList.toggle('hidden')
+    btnBurger.classList.toggle('hidden')
+    nav.classList.toggle('hidden')
+})
